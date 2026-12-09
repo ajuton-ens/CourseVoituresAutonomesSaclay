@@ -90,7 +90,6 @@ Voici une liste de matériel, de fournisseurs et de prix TTC indicatifs.
 
 
 * Module Sonar SRF10 Devantech - Roboshop RB-Dev-10 - 36,86 €
-* Module d'Orientation Absolue 9 DOF BNO055	Devantech - Roboshop RB-Dev-91 - 31,73 €
 * Carte microcontrôleur Nucleo-G431KB - Farnell 3132398 - 10,89 €
 * Câble USB RS PRO, Micro-USB B vers USB A, 0.5m - RS 236-9078 - 2,89 €	
 * Fourche optique, avec câbles	OPTEK TECHNOLOGY OPB815WZ - Farnell 1497919 - 5,39 €
@@ -104,10 +103,9 @@ Voici une liste de matériel, de fournisseurs et de prix TTC indicatifs.
 * Tamiya Pièce de Direction alu TT-02 54752 - RCTEAM 54752 - 67,20 €
 * SkyRC Chargeur Nimh eN18 1.2A - RCTeam SK100184-01 - 19,90 €
 * Robitronic Chargeur Peak Charger NiMh 1A - RCTEAM R01018 - 15,90 €
-* Absima Batterie NIMH 7.2V 4200mAh - RCTeam 4100012 - 2 x 23,90 €
+* Absima Batterie NIMH 7.2V 4200mAh - RCTeam 4100012 - 23,90 €
 
-* Raspberry Pi 5 8 Go - Kubii - 204 €
-* Ventilateur dissipateur officiel pour Raspberry Pi 5 - Kubii - 6 €
+* Raspberry Pi 4 8 Go - Kubii - 198 €
 * Câble Micro-HDMI vers HDMI (type A) 1M pour PI4 - Kubii - 4,50 €
 * Carte Micro-SD SanDisk Classe 10 - Kubii - 16,20 €
 * Module caméra v3 Raspberry Pi grand angle - Kubii - 39 €
@@ -125,7 +123,7 @@ Voici une liste de matériel, de fournisseurs et de prix TTC indicatifs.
 
 **Options :**
 
-Il est possible de remplacer le nano-ordinateur Raspberry Pi par une carte GPU Jetson Orin. 
+Il est possible de remplacer le nano-ordinateur Raspberry Pi 4 par une carte GPU Jetson Orin ou une Raspberry Pi 5 (213 euros en 8 Go chez Kubii) avec un Ventilateur dissipateur officiel (6 €). La raspberry Pi 5 reboote facilement, il faut mieux une batterie séparée pour alimenter le moteur de propulsion.
 
 Qualcomm/Thundercomm propose aussi une carte similaire, la rubik Pi 3
 
@@ -133,6 +131,7 @@ Caméra RGBD à placer sur le toit :
 
 * Caméra Realsense D435i - Digikey 2311-82635D435IDKMP-ND - 445,54 €
 
+On peut ajouter une centrale inertielle (Module d'Orientation Absolue 9 DOF BNO055	Devantech - Roboshop RB-Dev-91 - 31,73 €)
 
 La ménagerie technologique propose l'ensemble des cartes électroniques de la voiture type pour 350 € et l'ensemble des pièces mécaniques pour 250 €
 								
